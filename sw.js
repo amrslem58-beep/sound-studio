@@ -1,4 +1,4 @@
-const CACHE = 'sound-studio-v2';
+const CACHE = 'sound-studio-v3';
 const SHELL = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
