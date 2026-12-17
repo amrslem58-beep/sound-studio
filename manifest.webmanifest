@@ -1,0 +1,19 @@
+{
+  "id": "/sound-studio/",
+  "name": "استوديو الصوت",
+  "short_name": "استوديو الصوت",
+  "description": "تعديل صوت الأغاني: باس، وسط، حاد، بريسيتات عربية، وتحميل النسخة المعدلة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/sound-studio/",
+  "scope": "/sound-studio/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D0C1D",
+  "theme_color": "#0D0C1D",
+  "icons": [
+    { "src": "/sound-studio/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/sound-studio/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/sound-studio/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
